@@ -1,7 +1,7 @@
 # vari-crypt-app
-# 🔐 Vari-Crypt: Secure Visual Messaging System
+# Vari-Crypt: Secure Visual Messaging System
 
-[cite_start]**Vari-Crypt** is a secure, lightweight communication tool that combines industrial-grade AES-256 (EAX Mode) encryption with a Visual Mapping Layer[cite: 16]. [cite_start]It transforms short messages (up to 20 words) into a visually noisy string of emojis, mathematical symbols, Greek letters, and alphanumeric characters, making secure communication appear as random digital artifacts[cite: 17].
+[cite_start]**Vari-Crypt** is a secure, lightweight communication tool that combines industrial-grade AES-256 (EAX Mode) encryption with a Visual Mapping Layer. [cite_start]It transforms short messages (up to 20 words) into a visually noisy string of emojis, mathematical symbols, Greek letters, and alphanumeric characters, making secure communication appear as random digital artifacts.
 
 **Academic Context:**
 * [cite_start]**Course:** Bachelor of Computer Application [cite: 11]
